@@ -1,0 +1,12 @@
+{
+  "listen_host": "0.0.0.0",
+  "listen_port": 8080,
+  "api_token": "2026-auto-mailing-001",
+  "sender_name": "Metabiomed",
+  "sender_email": "jinwon.eom@meta-biomed.com",
+  "sender_password": "change-this-password",
+  "smtp_host": "gwsmtp.ktbizoffice.com",
+  "smtp_port": 587,
+  "smtp_security": "starttls",
+  "smtp_username": "jinwon.eom@meta-biomed.com"
+}
